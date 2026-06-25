@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Secure checkout and payment gateway for your custom Aether Prism. Mock payment validation and verification.">
+  <title>Aether Prism | Secure Checkout</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        AETHER <span>PRISM</span>
+      </a>
+      <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="product.html" class="nav-link">Customize</a>
+        <a href="specs.html" class="nav-link">Tech Specs</a>
+        <a href="checkout.html" class="nav-link">Buy Now</a>
+        <a href="about.html" class="nav-link">Arjun & Future</a>
+      </nav>
+      <button class="menu-btn" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Checkout Workspace -->
+  <main>
+    <div class="glass-panel">
+      <div class="checkout-grid">
+        <!-- Form Left -->
+        <div>
+          <h2 style="font-size: 2.2rem; margin-bottom: 24px;">Secure Checkout</h2>
+          
+          <form id="payment-checkout-form" class="payment-form">
+            <!-- Section 1: Customer Details -->
+            <div class="form-group">
+              <label for="checkout-email">Contact Information</label>
+              <input type="email" id="checkout-email" class="form-input" placeholder="you@example.com" required>
+            </div>
+
+            <!-- Section 2: Card Info -->
+            <div class="form-group">
+              <label for="card-name">Cardholder Name</label>
+              <input type="text" id="card-name" class="form-input" placeholder="Arjun Dev" required>
+            </div>
+
+            <div class="form-group">
+              <label for="card-number">Card Number</label>
+              <input type="text" id="card-number" class="form-input" placeholder="4111 2222 3333 4444" maxlength="19" required>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="card-expiry">Expiration Date</label>
+                <input type="text" id="card-expiry" class="form-input" placeholder="MM/YY" maxlength="5" required>
+              </div>
+              <div class="form-group">
+                <label for="card-cvv">CVV Code</label>
+                <input type="password" id="card-cvv" class="form-input" placeholder="•••" maxlength="3" required>
+              </div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width: 100%; margin-top: 12px; height: 50px;">Complete Purchase</button>
+          </form>
+        </div>
+
+        <!-- Summary & Visual Card Right -->
+        <div class="payment-visualization">
+          <!-- Credit Card Mockup -->
+          <div class="credit-card-mockup">
+            <div class="card-top">
+              <div class="card-chip"></div>
+              <div class="card-network">AETHER CARD</div>
+            </div>
+            <div class="card-number-display">•••• •••• •••• ••••</div>
+            <div class="card-bottom">
+              <div>
+                <div class="card-holder-label">Card Holder</div>
+                <div class="card-holder-value">YOUR NAME HERE</div>
+              </div>
+              <div>
+                <div class="card-expiry-label">Expires</div>
+                <div class="card-expiry-value">MM/YY</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Order Summary -->
+          <div class="order-summary">
+            <h3 style="font-size: 1.1rem; margin-bottom: 16px; border-bottom: 1px solid var(--panel-border); padding-bottom: 12px;">Order Summary</h3>
+            <div class="summary-row">
+              <span>Aether Prism (Base Core Edition)</span>
+              <span>$299.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Shipping & Handling</span>
+              <span>$15.00</span>
+            </div>
+            <div class="summary-row">
+              <span>Estimated VAT (8%)</span>
+              <span>$24.90</span>
+            </div>
+            <div class="summary-row total">
+              <span>Total Amount</span>
+              <span>$338.90</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Success Window Modal Overlay -->
+  <div class="success-overlay">
+    <div class="success-card">
+      <div class="success-icon">✓</div>
+      <h2 style="font-size: 1.8rem; margin-bottom: 12px;">Order Processed!</h2>
+      <p style="margin-bottom: 24px; font-size: 0.95rem; color: var(--text-secondary);">Thank you for choosing Aether Prism. Arjun's demo checkout system has successfully validated your mock transactions. A confirmation has been simulated to your inbox.</p>
+      <button id="btn-close-success" class="btn btn-primary" style="min-width: 150px;">Close Window</button>
+    </div>
+  </div>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-signature">
+      Designed & Developed with <span class="heart-icon">♥</span> by <span class="designer-name">Arjun</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Customize your Aether Prism. Swap neon finishes, upgrade lenses, and build the ultimate holographic glasses.">
+  <title>Aether Prism | Customize</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        AETHER <span>PRISM</span>
+      </a>
+      <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="product.html" class="nav-link">Customize</a>
+        <a href="specs.html" class="nav-link">Tech Specs</a>
+        <a href="checkout.html" class="nav-link">Buy Now</a>
+        <a href="about.html" class="nav-link">Arjun & Future</a>
+      </nav>
+      <button class="menu-btn" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Product Customizer Workspace -->
+  <main>
+    <div class="glass-panel">
+      <div class="customizer-layout">
+        <!-- Preview Panel -->
+        <div class="customizer-preview">
+          <!-- 3D Canvas Placeholder Slot for Future Upgrade -->
+          <div id="product-3d-canvas-container" style="width:100%; position:relative; text-align:center;">
+            <div class="scanner-line"></div>
+            <img src="product.png" alt="Aether Prism Customizer Preview" class="product-image" style="max-height: 380px;">
+            
+            <!-- Three.js Integration Hook Note -->
+            <!-- Uncomment and load three.min.js to replace image with 3D model later -->
+            <!-- <canvas id="three-canvas"></canvas> -->
+          </div>
+        </div>
+
+        <!-- Configuration Settings -->
+        <div class="config-options">
+          <div>
+            <h2 class="config-product-name" style="font-size: 2.2rem; margin-bottom: 8px;">Aether Prism</h2>
+            <p style="margin-bottom: 24px;">Assemble your personalized hardware configuration below. Select from premium laser-etched finishes and processor variants.</p>
+          </div>
+
+          <!-- Option 1: Finishes (Color Swatches) -->
+          <div class="config-group">
+            <span class="config-label">Color Finish</span>
+            <div class="swatch-container">
+              <div class="swatch active" title="Cyan Spark"></div>
+              <div class="swatch" title="Neon Emerald"></div>
+              <div class="swatch" title="Solar Flare"></div>
+              <div class="swatch" title="Hyper Purple"></div>
+            </div>
+          </div>
+
+          <!-- Option 2: Lens / Processing Modules -->
+          <div class="config-group">
+            <span class="config-label">Processing Core</span>
+            <div class="card-options">
+              <div class="card-option active" data-model="base">
+                <h4>Single Aether-V2 Core</h4>
+                <p>Standard holographic overlay and environment awareness. Latency: 4ms.</p>
+              </div>
+              <div class="card-option" data-model="pro">
+                <h4>Dual Neural-Synapse Core</h4>
+                <p>Advanced real-time AI spatial renders and higher frame rates. Latency: 1ms.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Price & CTA -->
+          <div style="border-top: 1px solid var(--panel-border); padding-top: 24px; display: flex; align-items: center; justify-content: space-between;">
+            <div>
+              <span class="config-label" style="font-size: 0.8rem;">Pricing</span>
+              <h3 class="config-product-price" style="font-size: 2rem; color: var(--color-primary);">--</h3>
+            </div>
+            <a href="checkout.html" class="btn btn-primary">Proceed to Buy</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-signature">
+      Designed & Developed with <span class="heart-icon">♥</span> by <span class="designer-name">Arjun</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

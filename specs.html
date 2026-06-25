@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Technical specifications and interactive stats dashboard for Aether Prism AR Glasses.">
+  <title>Aether Prism | Tech Specs</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        AETHER <span>PRISM</span>
+      </a>
+      <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="product.html" class="nav-link">Customize</a>
+        <a href="specs.html" class="nav-link">Tech Specs</a>
+        <a href="checkout.html" class="nav-link">Buy Now</a>
+        <a href="about.html" class="nav-link">Arjun & Future</a>
+      </nav>
+      <button class="menu-btn" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Specifications Dashboard -->
+  <main>
+    <div class="glass-panel">
+      <div class="section-header" style="text-align: left; margin-bottom: 40px;">
+        <h2 style="font-size: 2.2rem;">Specifications Dashboard</h2>
+        <p>Analyze performance diagnostics and visual metrics measured directly from our hardware benchmarks.</p>
+      </div>
+
+      <div class="specs-container">
+        <!-- Column 1: Core Performance Dials -->
+        <div class="specs-column">
+          <div class="specs-display-panel">
+            <h3>Visual & Processing Performance</h3>
+            <div class="dial-grid">
+              <!-- Dial 1 -->
+              <div class="dial-item">
+                <div class="radial-dial">
+                  <svg class="radial-svg" width="120" height="120" viewBox="0 0 100 100">
+                    <defs>
+                      <linearGradient id="cyan-purple-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+                        <stop offset="0%" stop-color="var(--color-primary)" />
+                        <stop offset="100%" stop-color="var(--color-secondary)" />
+                      </linearGradient>
+                    </defs>
+                    <circle class="radial-bg" cx="50" cy="50" r="45" />
+                    <circle class="radial-fill" cx="50" cy="50" r="45" data-target-percent="90" />
+                  </svg>
+                  <div class="dial-value">120°</div>
+                </div>
+                <h4>Field of View</h4>
+                <p style="font-size: 0.75rem; margin-top: 4px;">Ultra-wide immersive horizontal viewing angle</p>
+              </div>
+
+              <!-- Dial 2 -->
+              <div class="dial-item">
+                <div class="radial-dial">
+                  <svg class="radial-svg" width="120" height="120" viewBox="0 0 100 100">
+                    <circle class="radial-bg" cx="50" cy="50" r="45" />
+                    <circle class="radial-fill" cx="50" cy="50" r="45" data-target-percent="95" />
+                  </svg>
+                  <div class="dial-value">240Hz</div>
+                </div>
+                <h4>Refresh Rate</h4>
+                <p style="font-size: 0.75rem; margin-top: 4px;">Flicker-free micro-LED refresh frequency</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="specs-display-panel">
+            <h3>Optic Transparency</h3>
+            <p style="font-size: 0.9rem; margin-bottom: 16px;">Dynamic tint-shading automatically adjusts using molecular polarization cells to protect your eyes and heighten visibility under heavy light.</p>
+            <div class="gauge-item">
+              <div class="gauge-meta">
+                <span>Auto-Shading Speed</span>
+                <span>0.2s</span>
+              </div>
+              <div class="gauge-bar-outer">
+                <div class="gauge-bar-inner" data-target-percent="85"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Column 2: Diagnostic Diagnostics -->
+        <div class="specs-column">
+          <div class="specs-display-panel">
+            <h3>Neural Interface Metrics</h3>
+            <div class="spec-gauge-row">
+              <!-- Gauge 1 -->
+              <div class="gauge-item">
+                <div class="gauge-meta">
+                  <span>Brainwave Frequency Sensitivity</span>
+                  <span>98%</span>
+                </div>
+                <div class="gauge-bar-outer">
+                  <div class="gauge-bar-inner" data-target-percent="98"></div>
+                </div>
+              </div>
+              <!-- Gauge 2 -->
+              <div class="gauge-item">
+                <div class="gauge-meta">
+                  <span>Spatial Depth Mapping Grid Precision</span>
+                  <span>0.5mm</span>
+                </div>
+                <div class="gauge-bar-outer">
+                  <div class="gauge-bar-inner" data-target-percent="92"></div>
+                </div>
+              </div>
+              <!-- Gauge 3 -->
+              <div class="gauge-item">
+                <div class="gauge-meta">
+                  <span>Solid Quantum Core Thermal Control</span>
+                  <span>34°C</span>
+                </div>
+                <div class="gauge-bar-outer">
+                  <div class="gauge-bar-inner" data-target-percent="74"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="specs-display-panel">
+            <h3>Physical Properties</h3>
+            <div class="spec-gauge-row">
+              <!-- Gauge 1 -->
+              <div class="gauge-item">
+                <div class="gauge-meta">
+                  <span>Chassis Weight (Carbon Infused)</span>
+                  <span>42 grams</span>
+                </div>
+                <div class="gauge-bar-outer">
+                  <div class="gauge-bar-inner" data-target-percent="95"></div>
+                </div>
+              </div>
+            </div>
+            <p style="font-size: 0.85rem; margin-top: 16px; color: var(--text-muted);">Benchmarks gathered using Core-Diagnostic software v2.1. Results may vary depending on ambient room temperatures and individual neural signal strength.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-signature">
+      Designed & Developed with <span class="heart-icon">♥</span> by <span class="designer-name">Arjun</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

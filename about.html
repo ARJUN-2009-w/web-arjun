@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Arjun and future 3D/AI upgrade developer documentation for the Aether Prism.">
+  <title>Aether Prism | About Arjun & Future</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header Section -->
+  <header>
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        AETHER <span>PRISM</span>
+      </a>
+      <nav>
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="product.html" class="nav-link">Customize</a>
+        <a href="specs.html" class="nav-link">Tech Specs</a>
+        <a href="checkout.html" class="nav-link">Buy Now</a>
+        <a href="about.html" class="nav-link">Arjun & Future</a>
+      </nav>
+      <button class="menu-btn" aria-label="Toggle Menu">☰</button>
+    </div>
+  </header>
+
+  <!-- Developer Profile & Future Tech Sandbox -->
+  <main>
+    <div class="about-layout">
+      <!-- Profile Column Left -->
+      <div class="glass-panel profile-card">
+        <div class="avatar-container">
+          <div class="avatar-inner">A</div>
+        </div>
+        <h2 style="font-size: 1.8rem; margin-bottom: 8px;">Created by Arjun</h2>
+        <p style="color: var(--color-primary); font-weight: 600; font-family: var(--font-display); margin-bottom: 16px;">Lead Creative Engineer</p>
+        <p style="font-size: 0.95rem; margin-bottom: 24px; max-width: 320px;">Passionate developer focused on building ultra-premium web interfaces, immersive hardware showcases, and future-forward design systems.</p>
+        
+        <div class="social-links">
+          <a class="social-btn" href="#" aria-label="GitHub">🐙</a>
+          <a class="social-btn" href="#" aria-label="LinkedIn">💼</a>
+          <a class="social-btn" href="#" aria-label="Twitter">🐦</a>
+        </div>
+      </div>
+
+      <!-- Tech Sandbox Column Right -->
+      <div class="glass-panel sandbox-card">
+        <div class="dev-header">
+          <h3 style="font-size: 1.3rem;">Extensibility & Sandbox</h3>
+          <span class="dev-badge">READY FOR UPGRADES</span>
+        </div>
+        <p style="font-size: 0.95rem; margin-bottom: 20px;">This website is engineered for easy extensibility. When you are ready to implement advanced features, plug your visual rendering engines directly into the pre-configured sections.</p>
+
+        <!-- Slot 1: Three.js 3D Viewer -->
+        <div class="sandbox-slot">
+          <h4 style="margin-bottom: 8px; color: #fff;">1. 3D Visualization (Three.js / Spline)</h4>
+          <p>Swap the static image on the customization page with an interactive 3D model canvas. You can load Three.js scripts in the footer and instantiate the WebGLRenderer.</p>
+          <div class="code-mockup">
+// Load Three.js library and render model in product.html
+import * as THREE from 'three';
+const scene = new THREE.Scene();
+const camera = new THREE.PerspectiveCamera(75, w / h, 0.1, 1000);
+const renderer = new THREE.WebGLRenderer({ canvas: document.querySelector('#three-canvas'), alpha: true });
+          </div>
+        </div>
+
+        <!-- Slot 2: Stable Diffusion AI Visualizer -->
+        <div class="sandbox-slot">
+          <h4 style="margin-bottom: 8px; color: #fff;">2. AI Image Generator (Stable Diffusion)</h4>
+          <p>Integrate a text-to-image API. Allow buyers to describe their custom frame styles or backgrounds, and display the AI generated result directly on the product.</p>
+          <div class="code-mockup">
+// Trigger Stable Diffusion Generation
+async function generateAIVisual(promptText) {
+  const response = await fetch('https://api.stability.ai/v1/generation/...', { ... });
+  const data = await response.json();
+  document.querySelector('.product-image').src = data.generated_image_url;
+}
+          </div>
+        </div>
+
+        <!-- Mock Console Demo -->
+        <div style="text-align: right; margin-top: 16px;">
+          <button id="btn-run-code" class="btn btn-secondary">Test Connection Hooks</button>
+        </div>
+        <pre id="console-output" class="code-mockup" style="background:#06060c; min-height: 80px; color:#00ff87;"></pre>
+      </div>
+    </div>
+  </main>
+
+  <!-- Footer Section -->
+  <footer>
+    <div class="footer-signature">
+      Designed & Developed with <span class="heart-icon">♥</span> by <span class="designer-name">Arjun</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
